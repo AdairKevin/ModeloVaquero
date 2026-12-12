@@ -130,6 +130,11 @@
     "boton": "Ver mesa de regalos",
     "enlace": ""
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Tu pase",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "frase": "Los mejores momentos merecen ser compartidos",
     "destacado": "¡Te esperamos!",

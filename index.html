@@ -697,6 +697,16 @@
             </div>
           </section>
 
+          <!-- PASE (boletos digitales): solo aparece cuando el link trae ?id=CODIGO -->
+          {{#boletos}}
+          <section class="pase" data-boleto="{{boletos.evento}}" hidden>
+            <p class="pase-titulo">{{boletos.titulo}}</p>
+            <p class="pase-reservado">{{boletos.reservado}}</p>
+            <p class="pase-nombre" data-boleto-nombre></p>
+            <p class="pase-lugares" data-boleto-lugares></p>
+          </section>
+          {{/boletos}}
+
           <!-- 9. CONFIRMACIÓN (RSVP por WhatsApp; el número va en confirmacion.whatsapp) -->
           {{#confirmacion}}
           <section class="section-message">
@@ -748,6 +758,7 @@
       </main>
 
       <script src="./assets/js/main.js"></script>
+      {{#boletos}}<script src="./assets/js/boletos.js"></script>{{/boletos}}
     </template>
 
     <script src="./assets/js/motor.js"></script>

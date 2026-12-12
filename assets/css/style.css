@@ -2019,6 +2019,51 @@
   font-size: 0.78rem;
 }
 
+/* ===== PASE (boletos digitales): boleto de cartón con muescas a los lados ===== */
+.pase {
+  width: min(100% - 40px, 380px);
+  margin: var(--espacio-seccion) auto 0;
+  padding: 24px 34px 26px;
+  background: radial-gradient(circle at 0 50%, transparent 15px, var(--color-card) 16px) left / 51% 100% no-repeat,
+    radial-gradient(circle at 100% 50%, transparent 15px, var(--color-card) 16px) right / 51% 100% no-repeat;
+  filter: drop-shadow(0 8px 14px rgba(40, 10, 40, 0.3));
+  color: var(--color-text);
+  text-align: center;
+  text-shadow: none;
+}
+.pase[hidden],
+.pase:not([data-estado="listo"]) .pase-reservado {
+  display: none;
+}
+.pase p {
+  margin: 0;
+  color: inherit;
+  text-shadow: none;
+}
+.pase .pase-titulo {
+  padding-bottom: 14px;
+  border-bottom: 2px dashed var(--color-primary);
+  font-family: var(--font-title);
+  font-size: 1.6rem;
+  color: var(--color-primary);
+}
+.pase .pase-reservado {
+  margin-top: 16px;
+  font-size: 0.95rem;
+}
+.pase .pase-nombre {
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.pase .pase-lugares {
+  margin-top: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--color-secondary);
+}
+
 /* ===== FOOTER ===== */
 footer {
   padding: 20px;
