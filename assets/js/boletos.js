@@ -31,7 +31,7 @@
     guardado = JSON.parse(localStorage.getItem(memoria));
   } catch {}
   if (guardado) mostrarBoleto(guardado);
-  else mostrar("Cargando tu pase…", "");
+  else mostrar("Cargando el pase…", "");
 
   async function consultar(esperas) {
     try {
@@ -48,11 +48,11 @@
         try {
           localStorage.removeItem(memoria);
         } catch {}
-        return mostrar(boleto.error, "Escríbele a quien te invitó.");
+        return mostrar(boleto.error, "Los anfitriones pueden enviar uno nuevo.");
       }
     } catch {}
     if (esperas.length) setTimeout(() => consultar(esperas.slice(1)), esperas[0]);
-    else if (!guardado) mostrar("No pudimos cargar tu pase", "Vuelve a abrir tu link en un momento.");
+    else if (!guardado) mostrar("No pudimos cargar el pase", "Intentar de nuevo en un momento.");
   }
   consultar([2000, 5000, 10000]);
 })();
